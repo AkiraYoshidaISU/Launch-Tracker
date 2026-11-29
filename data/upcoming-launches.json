@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T19:01:28.590Z",
+  "generated_at": "2026-11-29T00:44:43.655Z",
   "source": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=30&hide_recent_previous=true",
   "result_count": 30,
   "results": [
@@ -27,7 +27,7 @@
     {
       "id": "b0d27def-0a88-44c3-a947-1fd5b8503e2c",
       "name": "Falcon 9 Block 5 | USSF-380",
-      "net": "2026-11-29T06:26:45Z",
+      "net": "2026-11-29T08:26:35Z",
       "mission": {
         "name": "USSF-380"
       },
