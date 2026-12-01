@@ -1,29 +1,8 @@
 {
-  "generated_at": "2026-11-30T15:55:24.183Z",
+  "generated_at": "2026-12-01T06:20:51.353Z",
   "source": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=30&hide_recent_previous=true",
   "result_count": 30,
   "results": [
-    {
-      "id": "8b46d360-6b3b-423f-9036-d5568e485624",
-      "name": "Kinetica 1 | Unknown Payload",
-      "net": "2026-12-01T01:45:00Z",
-      "mission": {
-        "name": "Unknown Payload"
-      },
-      "rocket": {
-        "configuration": {
-          "full_name": "Kinetica 1",
-          "name": "Kinetica 1"
-        }
-      },
-      "pad": {
-        "name": "South China Sea (launch location 4)",
-        "location": {
-          "name": "Haiyang Oriental Spaceport",
-          "country_code": "CHN"
-        }
-      }
-    },
     {
       "id": "e2523821-9760-4cb4-ad1f-7ce2e30419bd",
       "name": "Kuaizhou 11 | Unknown Payload",
@@ -48,7 +27,7 @@
     {
       "id": "5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
       "name": "Falcon 9 Block 5 | NROL-132",
-      "net": "2026-12-02T20:30:00Z",
+      "net": "2026-12-03T20:16:00Z",
       "mission": {
         "name": "NROL-132"
       },
@@ -83,6 +62,27 @@
         "name": "Space Launch Complex 40",
         "location": {
           "name": "Cape Canaveral SFS, FL, USA",
+          "country_code": "USA"
+        }
+      }
+    },
+    {
+      "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
+      "name": "Falcon 9 Block 5 | OneWeb 21",
+      "net": "2026-12-06T15:44:00Z",
+      "mission": {
+        "name": "OneWeb 21"
+      },
+      "rocket": {
+        "configuration": {
+          "full_name": "Falcon 9 Block 5",
+          "name": "Falcon 9"
+        }
+      },
+      "pad": {
+        "name": "Space Launch Complex 4E",
+        "location": {
+          "name": "Vandenberg SFB, CA, USA",
           "country_code": "USA"
         }
       }
@@ -177,69 +177,6 @@
       "net": "2026-12-31T00:00:00Z",
       "mission": {
         "name": "NROL-195"
-      },
-      "rocket": {
-        "configuration": {
-          "full_name": "Falcon 9 Block 5",
-          "name": "Falcon 9"
-        }
-      },
-      "pad": {
-        "name": "Space Launch Complex 4E",
-        "location": {
-          "name": "Vandenberg SFB, CA, USA",
-          "country_code": "USA"
-        }
-      }
-    },
-    {
-      "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
-      "name": "Falcon 9 Block 5 | OneWeb 21",
-      "net": "2026-12-31T00:00:00Z",
-      "mission": {
-        "name": "OneWeb 21"
-      },
-      "rocket": {
-        "configuration": {
-          "full_name": "Falcon 9 Block 5",
-          "name": "Falcon 9"
-        }
-      },
-      "pad": {
-        "name": "Space Launch Complex 4E",
-        "location": {
-          "name": "Vandenberg SFB, CA, USA",
-          "country_code": "USA"
-        }
-      }
-    },
-    {
-      "id": "71df1dd0-d658-4762-b0bc-0fca6886aea7",
-      "name": "Falcon 9 Block 5 | SDA Tranche 2 Transport Layer D",
-      "net": "2026-12-31T00:00:00Z",
-      "mission": {
-        "name": "SDA Tranche 2 Transport Layer D"
-      },
-      "rocket": {
-        "configuration": {
-          "full_name": "Falcon 9 Block 5",
-          "name": "Falcon 9"
-        }
-      },
-      "pad": {
-        "name": "Unknown Pad",
-        "location": {
-          "name": "Cape Canaveral SFS, FL, USA",
-          "country_code": "USA"
-        }
-      }
-    },
-    {
-      "id": "71ed4649-8d71-42e8-8548-d42ffa2c5a6e",
-      "name": "Falcon 9 Block 5 | SDA Tranche 2 Transport Layer E",
-      "net": "2026-12-31T00:00:00Z",
-      "mission": {
-        "name": "SDA Tranche 2 Transport Layer E"
       },
       "rocket": {
         "configuration": {
@@ -445,53 +382,11 @@
       }
     },
     {
-      "id": "60f4ba6c-4201-4727-94aa-0015a5a0023f",
-      "name": "Spectrum | 1 x Pelican satellite",
-      "net": "2026-12-31T00:00:00Z",
-      "mission": {
-        "name": "1 x Pelican satellite"
-      },
-      "rocket": {
-        "configuration": {
-          "full_name": "Spectrum",
-          "name": "Spectrum"
-        }
-      },
-      "pad": {
-        "name": "Orbital Launch Pad",
-        "location": {
-          "name": "Andøya Spaceport",
-          "country_code": "NOR"
-        }
-      }
-    },
-    {
       "id": "dff42a2e-f047-48d7-b260-3888d3a4fe33",
       "name": "Spectrum | AT-Astra and Others (Spectrum Flight 3)",
       "net": "2026-12-31T00:00:00Z",
       "mission": {
         "name": "AT-Astra and Others (Spectrum Flight 3)"
-      },
-      "rocket": {
-        "configuration": {
-          "full_name": "Spectrum",
-          "name": "Spectrum"
-        }
-      },
-      "pad": {
-        "name": "Orbital Launch Pad",
-        "location": {
-          "name": "Andøya Spaceport",
-          "country_code": "NOR"
-        }
-      }
-    },
-    {
-      "id": "b48e32c5-3776-4684-a956-5ea4df032e90",
-      "name": "Spectrum | ΣYNDEO-3",
-      "net": "2026-12-31T00:00:00Z",
-      "mission": {
-        "name": "ΣYNDEO-3"
       },
       "rocket": {
         "configuration": {
@@ -571,11 +466,11 @@
       }
     },
     {
-      "id": "0a07a23e-606a-4589-bf3e-c3e41bd4de51",
-      "name": "Falcon 9 Block 5 | SDA Tranche 2 Tracking Layer A",
+      "id": "4c78e865-8f03-4f47-a081-b507da270d19",
+      "name": "Falcon 9 Block 5 | USSF-31",
       "net": "2026-12-31T00:00:00Z",
       "mission": {
-        "name": "SDA Tranche 2 Tracking Layer A"
+        "name": "USSF-31"
       },
       "rocket": {
         "configuration": {
@@ -592,44 +487,143 @@
       }
     },
     {
-      "id": "cb1762f0-90f4-4902-a5f6-655a7ade25bf",
-      "name": "Falcon 9 Block 5 | SDA Tranche 2 Tracking Layer B",
+      "id": "4ca86de3-2ff8-4fd3-a22c-35b7fc618610",
+      "name": "Gravity-2 | Demo Flight",
       "net": "2026-12-31T00:00:00Z",
       "mission": {
-        "name": "SDA Tranche 2 Tracking Layer B"
+        "name": "Demo Flight"
       },
       "rocket": {
         "configuration": {
-          "full_name": "Falcon 9 Block 5",
-          "name": "Falcon 9"
+          "full_name": "Gravity-2",
+          "name": "Gravity-2"
         }
       },
       "pad": {
-        "name": "Unknown Pad",
+        "name": "Unknown launch location",
         "location": {
-          "name": "Cape Canaveral SFS, FL, USA",
+          "name": "Haiyang Oriental Spaceport",
+          "country_code": "CHN"
+        }
+      }
+    },
+    {
+      "id": "04522dea-1450-48f5-bc9d-2d7f1e637f9b",
+      "name": "HASTE | Leidos-3",
+      "net": "2026-12-31T00:00:00Z",
+      "mission": null,
+      "rocket": {
+        "configuration": {
+          "full_name": "Electron",
+          "name": "Electron"
+        }
+      },
+      "pad": {
+        "name": "Rocket Lab Launch Complex 2 (Launch Area 0 C)",
+        "location": {
+          "name": "Wallops Flight Facility, Virginia, USA",
           "country_code": "USA"
         }
       }
     },
     {
-      "id": "c703fab3-2ce4-4cf1-861d-754da3f3ad42",
-      "name": "Falcon 9 Block 5 | SDA Tranche 2 Transport Layer A",
+      "id": "0196fba7-dd6c-4ba0-bf71-e1460930ffde",
+      "name": "HASTE | Leidos-4",
       "net": "2026-12-31T00:00:00Z",
-      "mission": {
-        "name": "SDA Tranche 2 Transport Layer A"
-      },
+      "mission": null,
       "rocket": {
         "configuration": {
-          "full_name": "Falcon 9 Block 5",
-          "name": "Falcon 9"
+          "full_name": "Electron",
+          "name": "Electron"
         }
       },
       "pad": {
-        "name": "Space Launch Complex 4E",
+        "name": "Rocket Lab Launch Complex 2 (Launch Area 0 C)",
         "location": {
-          "name": "Vandenberg SFB, CA, USA",
+          "name": "Wallops Flight Facility, Virginia, USA",
           "country_code": "USA"
+        }
+      }
+    },
+    {
+      "id": "71489c66-8ecd-4610-9847-3620a543fd75",
+      "name": "HASTE | Leidos-5",
+      "net": "2026-12-31T00:00:00Z",
+      "mission": null,
+      "rocket": {
+        "configuration": {
+          "full_name": "Electron",
+          "name": "Electron"
+        }
+      },
+      "pad": {
+        "name": "Rocket Lab Launch Complex 2 (Launch Area 0 C)",
+        "location": {
+          "name": "Wallops Flight Facility, Virginia, USA",
+          "country_code": "USA"
+        }
+      }
+    },
+    {
+      "id": "84f8dd64-8146-45e1-b34c-7df662a59c65",
+      "name": "Hyperbola-3 | Demo Flight",
+      "net": "2026-12-31T00:00:00Z",
+      "mission": {
+        "name": "Demo Flight"
+      },
+      "rocket": {
+        "configuration": {
+          "full_name": "Hyperbola-3",
+          "name": "Hyperbola-3"
+        }
+      },
+      "pad": {
+        "name": "Commercial LC-2",
+        "location": {
+          "name": "Wenchang Space Launch Site, People's Republic of China",
+          "country_code": "CHN"
+        }
+      }
+    },
+    {
+      "id": "8d2a11e2-51e3-4841-a616-d41589373025",
+      "name": "Long March 10A | Demo Flight",
+      "net": "2026-12-31T00:00:00Z",
+      "mission": {
+        "name": "Demo Flight"
+      },
+      "rocket": {
+        "configuration": {
+          "full_name": "Long March 10A",
+          "name": "Long March 10A"
+        }
+      },
+      "pad": {
+        "name": "301",
+        "location": {
+          "name": "Wenchang Space Launch Site, People's Republic of China",
+          "country_code": "CHN"
+        }
+      }
+    },
+    {
+      "id": "dc570565-4dcf-4ab9-8174-bf88efef477f",
+      "name": "Long March 12A | Flight 2",
+      "net": "2026-12-31T00:00:00Z",
+      "mission": {
+        "name": "Flight 2"
+      },
+      "rocket": {
+        "configuration": {
+          "full_name": "Long March 12A",
+          "name": "Long March 12A"
+        }
+      },
+      "pad": {
+        "name": "Long March 12 series Pad",
+        "location": {
+          "name": "Jiuquan Satellite Launch Center, People's Republic of China",
+          "country_code": "CHN"
         }
       }
     }
