@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T02:49:37.879Z",
+  "generated_at": "2026-12-04T03:46:13.772Z",
   "source": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=30&hide_recent_previous=true",
   "result_count": 30,
   "results": [
@@ -48,7 +48,7 @@
     {
       "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
       "name": "Falcon 9 Block 5 | OneWeb 21",
-      "net": "2026-12-06T15:44:00Z",
+      "net": "2026-12-06T15:54:00Z",
       "mission": {
         "name": "OneWeb 21"
       },
@@ -90,7 +90,7 @@
     {
       "id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
       "name": "Falcon 9 Block 5 | NROL-53",
-      "net": "2026-12-10T13:50:00Z",
+      "net": "2026-12-10T14:01:00Z",
       "mission": {
         "name": "NROL-53"
       },
@@ -230,6 +230,27 @@
         "name": "Space Launch Complex 4E",
         "location": {
           "name": "Vandenberg SFB, CA, USA",
+          "country_code": "USA"
+        }
+      }
+    },
+    {
+      "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
+      "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
+      "net": "2026-12-31T00:00:00Z",
+      "mission": {
+        "name": "Starlink Group 31-3 (Starship Flight 16)"
+      },
+      "rocket": {
+        "configuration": {
+          "full_name": "Starship V3",
+          "name": "Starship"
+        }
+      },
+      "pad": {
+        "name": "Orbital Launch Pad 2",
+        "location": {
+          "name": "SpaceX Starbase, TX, USA",
           "country_code": "USA"
         }
       }
@@ -602,27 +623,6 @@
         "name": "301",
         "location": {
           "name": "Wenchang Space Launch Site, People's Republic of China",
-          "country_code": "CHN"
-        }
-      }
-    },
-    {
-      "id": "dc570565-4dcf-4ab9-8174-bf88efef477f",
-      "name": "Long March 12A | Flight 2",
-      "net": "2026-12-31T00:00:00Z",
-      "mission": {
-        "name": "Flight 2"
-      },
-      "rocket": {
-        "configuration": {
-          "full_name": "Long March 12A",
-          "name": "Long March 12A"
-        }
-      },
-      "pad": {
-        "name": "Long March 12 series Pad",
-        "location": {
-          "name": "Jiuquan Satellite Launch Center, People's Republic of China",
           "country_code": "CHN"
         }
       }
