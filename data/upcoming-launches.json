@@ -1,33 +1,12 @@
 {
-  "generated_at": "2026-12-04T03:46:13.772Z",
+  "generated_at": "2026-12-04T13:50:46.332Z",
   "source": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=30&hide_recent_previous=true",
   "result_count": 30,
   "results": [
     {
-      "id": "8bf5f61e-a7e1-41e6-aede-7b87e4beebab",
-      "name": "Falcon 9 Block 5 | CHORUS",
-      "net": "2026-12-04T12:55:00Z",
-      "mission": {
-        "name": "CHORUS"
-      },
-      "rocket": {
-        "configuration": {
-          "full_name": "Falcon 9 Block 5",
-          "name": "Falcon 9"
-        }
-      },
-      "pad": {
-        "name": "Space Launch Complex 40",
-        "location": {
-          "name": "Cape Canaveral SFS, FL, USA",
-          "country_code": "USA"
-        }
-      }
-    },
-    {
       "id": "5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
       "name": "Falcon 9 Block 5 | NROL-132",
-      "net": "2026-12-04T20:02:00Z",
+      "net": "2026-12-04T20:17:56Z",
       "mission": {
         "name": "NROL-132"
       },
@@ -63,6 +42,27 @@
         "location": {
           "name": "Vandenberg SFB, CA, USA",
           "country_code": "USA"
+        }
+      }
+    },
+    {
+      "id": "269aaac7-1875-4fd8-88df-dadfdea16c50",
+      "name": "Long March 4B | Unknown Payload",
+      "net": "2026-12-09T23:25:00Z",
+      "mission": {
+        "name": "Unknown Payload"
+      },
+      "rocket": {
+        "configuration": {
+          "full_name": "Long March 4B",
+          "name": "Long March 4B"
+        }
+      },
+      "pad": {
+        "name": "Launch Area 94 (SLS-2 / 603)",
+        "location": {
+          "name": "Jiuquan Satellite Launch Center, People's Republic of China",
+          "country_code": "CHN"
         }
       }
     },
