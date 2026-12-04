@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-04T13:50:46.332Z",
+  "generated_at": "2026-12-04T21:45:18.415Z",
   "source": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=30&hide_recent_previous=true",
   "result_count": 30,
   "results": [
     {
       "id": "5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
       "name": "Falcon 9 Block 5 | NROL-132",
-      "net": "2026-12-04T20:17:56Z",
+      "net": "2026-12-05T19:48:00Z",
       "mission": {
         "name": "NROL-132"
       },
@@ -27,7 +27,7 @@
     {
       "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
       "name": "Falcon 9 Block 5 | OneWeb 21",
-      "net": "2026-12-06T15:54:00Z",
+      "net": "2026-12-07T15:50:00Z",
       "mission": {
         "name": "OneWeb 21"
       },
