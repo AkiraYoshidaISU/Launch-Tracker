@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T00:48:59.435Z",
+  "generated_at": "2026-12-07T09:16:36.902Z",
   "source": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=30&hide_recent_previous=true",
   "result_count": 30,
   "results": [
@@ -84,6 +84,27 @@
         "location": {
           "name": "Vandenberg SFB, CA, USA",
           "country_code": "USA"
+        }
+      }
+    },
+    {
+      "id": "4fa7ff46-0475-41a1-ab4b-3eeea7386f54",
+      "name": "Long March 4B | Unknown Payload",
+      "net": "2026-12-11T03:10:00Z",
+      "mission": {
+        "name": "Unknown Payload"
+      },
+      "rocket": {
+        "configuration": {
+          "full_name": "Long March 4B",
+          "name": "Long March 4B"
+        }
+      },
+      "pad": {
+        "name": "Launch Complex 9",
+        "location": {
+          "name": "Taiyuan Satellite Launch Center, People's Republic of China",
+          "country_code": "CHN"
         }
       }
     },
@@ -602,27 +623,6 @@
         "name": "301",
         "location": {
           "name": "Wenchang Space Launch Site, People's Republic of China",
-          "country_code": "CHN"
-        }
-      }
-    },
-    {
-      "id": "dc570565-4dcf-4ab9-8174-bf88efef477f",
-      "name": "Long March 12A | Flight 2",
-      "net": "2026-12-31T00:00:00Z",
-      "mission": {
-        "name": "Flight 2"
-      },
-      "rocket": {
-        "configuration": {
-          "full_name": "Long March 12A",
-          "name": "Long March 12A"
-        }
-      },
-      "pad": {
-        "name": "Long March 12 series Pad",
-        "location": {
-          "name": "Jiuquan Satellite Launch Center, People's Republic of China",
           "country_code": "CHN"
         }
       }
