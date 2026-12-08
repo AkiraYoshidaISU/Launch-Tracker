@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T08:23:25.306Z",
+  "generated_at": "2026-12-08T20:40:34.910Z",
   "source": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=30&hide_recent_previous=true",
   "result_count": 30,
   "results": [
@@ -177,6 +177,27 @@
       "net": "2026-12-18T21:14:00Z",
       "mission": {
         "name": "Starlink Group 15-21"
+      },
+      "rocket": {
+        "configuration": {
+          "full_name": "Falcon 9 Block 5",
+          "name": "Falcon 9"
+        }
+      },
+      "pad": {
+        "name": "Space Launch Complex 4E",
+        "location": {
+          "name": "Vandenberg SFB, CA, USA",
+          "country_code": "USA"
+        }
+      }
+    },
+    {
+      "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
+      "name": "Falcon 9 Block 5 | Starlink Group 15-19",
+      "net": "2026-12-21T20:30:00Z",
+      "mission": {
+        "name": "Starlink Group 15-19"
       },
       "rocket": {
         "configuration": {
@@ -600,27 +621,6 @@
       },
       "pad": {
         "name": "Commercial LC-2",
-        "location": {
-          "name": "Wenchang Space Launch Site, People's Republic of China",
-          "country_code": "CHN"
-        }
-      }
-    },
-    {
-      "id": "8d2a11e2-51e3-4841-a616-d41589373025",
-      "name": "Long March 10A | Demo Flight",
-      "net": "2026-12-31T00:00:00Z",
-      "mission": {
-        "name": "Demo Flight"
-      },
-      "rocket": {
-        "configuration": {
-          "full_name": "Long March 10A",
-          "name": "Long March 10A"
-        }
-      },
-      "pad": {
-        "name": "301",
         "location": {
           "name": "Wenchang Space Launch Site, People's Republic of China",
           "country_code": "CHN"
