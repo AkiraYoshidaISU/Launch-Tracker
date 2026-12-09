@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T20:40:34.910Z",
+  "generated_at": "2026-12-09T05:14:41.932Z",
   "source": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=30&hide_recent_previous=true",
   "result_count": 30,
   "results": [
@@ -27,7 +27,7 @@
     {
       "id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
       "name": "Falcon 9 Block 5 | NROL-53",
-      "net": "2026-12-10T14:01:00Z",
+      "net": "2026-12-10T14:00:00Z",
       "mission": {
         "name": "NROL-53"
       },
