@@ -1,29 +1,8 @@
 {
-  "generated_at": "2026-12-10T08:26:53.563Z",
+  "generated_at": "2026-12-11T01:47:45.531Z",
   "source": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=30&hide_recent_previous=true",
   "result_count": 30,
   "results": [
-    {
-      "id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
-      "name": "Falcon 9 Block 5 | NROL-53",
-      "net": "2026-12-10T14:00:00Z",
-      "mission": {
-        "name": "NROL-53"
-      },
-      "rocket": {
-        "configuration": {
-          "full_name": "Falcon 9 Block 5",
-          "name": "Falcon 9"
-        }
-      },
-      "pad": {
-        "name": "Space Launch Complex 4E",
-        "location": {
-          "name": "Vandenberg SFB, CA, USA",
-          "country_code": "USA"
-        }
-      }
-    },
     {
       "id": "4fa7ff46-0475-41a1-ab4b-3eeea7386f54",
       "name": "Long March 4B | Unknown Payload",
@@ -46,9 +25,51 @@
       }
     },
     {
+      "id": "a2987e9d-6996-4d39-a386-4de61b3f122d",
+      "name": "Angara 1.2 | Kosmos (Unknown Payload)",
+      "net": "2026-12-11T06:00:00Z",
+      "mission": {
+        "name": "Kosmos (Unknown Payload)"
+      },
+      "rocket": {
+        "configuration": {
+          "full_name": "Angara 1.2",
+          "name": "Angara 1.2"
+        }
+      },
+      "pad": {
+        "name": "35/1",
+        "location": {
+          "name": "Plesetsk Cosmodrome, Russian Federation",
+          "country_code": "RUS"
+        }
+      }
+    },
+    {
+      "id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
+      "name": "Falcon 9 Block 5 | NROL-53",
+      "net": "2026-12-11T14:00:00Z",
+      "mission": {
+        "name": "NROL-53"
+      },
+      "rocket": {
+        "configuration": {
+          "full_name": "Falcon 9 Block 5",
+          "name": "Falcon 9"
+        }
+      },
+      "pad": {
+        "name": "Space Launch Complex 4E",
+        "location": {
+          "name": "Vandenberg SFB, CA, USA",
+          "country_code": "USA"
+        }
+      }
+    },
+    {
       "id": "548df42c-ae26-4cc9-921a-f0042941911a",
       "name": "Electron | BlackSky Gen-3 6",
-      "net": "2026-12-11T13:15:00Z",
+      "net": "2026-12-12T12:45:00Z",
       "mission": {
         "name": "BlackSky Gen-3 6"
       },
@@ -69,7 +90,7 @@
     {
       "id": "204d06d4-dc38-4551-9f8b-129db30504c5",
       "name": "Falcon 9 Block 5 | USSF-321",
-      "net": "2026-12-13T00:20:00Z",
+      "net": "2026-12-14T00:11:00Z",
       "mission": {
         "name": "USSF-321"
       },
@@ -130,9 +151,30 @@
       }
     },
     {
+      "id": "987c220c-0e1f-41ed-95b4-5980efa8e907",
+      "name": "Kinetica 1 | Unknown Payload",
+      "net": "2026-12-15T03:15:00Z",
+      "mission": {
+        "name": "Unknown Payload"
+      },
+      "rocket": {
+        "configuration": {
+          "full_name": "Kinetica 1",
+          "name": "Kinetica 1"
+        }
+      },
+      "pad": {
+        "name": "Yellow Sea (launch location 6)",
+        "location": {
+          "name": "Haiyang Oriental Spaceport",
+          "country_code": "CHN"
+        }
+      }
+    },
+    {
       "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
       "name": "Falcon 9 Block 5 | USSF-xxx (\"R-8\")",
-      "net": "2026-12-16T02:35:00Z",
+      "net": "2026-12-17T02:21:00Z",
       "mission": {
         "name": "USSF-xxx (\"R-8\")"
       },
@@ -147,27 +189,6 @@
         "location": {
           "name": "Vandenberg SFB, CA, USA",
           "country_code": "USA"
-        }
-      }
-    },
-    {
-      "id": "987c220c-0e1f-41ed-95b4-5980efa8e907",
-      "name": "Smart Dragon 3 | Unknown Payload",
-      "net": "2026-12-17T02:00:00Z",
-      "mission": {
-        "name": "Unknown Payload"
-      },
-      "rocket": {
-        "configuration": {
-          "full_name": "Smart Dragon 3",
-          "name": "Smart Dragon 3"
-        }
-      },
-      "pad": {
-        "name": "Rizhao offshore launch location",
-        "location": {
-          "name": "Haiyang Oriental Spaceport",
-          "country_code": "CHN"
         }
       }
     },
@@ -193,27 +214,6 @@
       }
     },
     {
-      "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
-      "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-      "net": "2026-12-18T21:14:00Z",
-      "mission": {
-        "name": "Starlink Group 15-21"
-      },
-      "rocket": {
-        "configuration": {
-          "full_name": "Falcon 9 Block 5",
-          "name": "Falcon 9"
-        }
-      },
-      "pad": {
-        "name": "Space Launch Complex 4E",
-        "location": {
-          "name": "Vandenberg SFB, CA, USA",
-          "country_code": "USA"
-        }
-      }
-    },
-    {
       "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
       "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
       "net": "2026-12-19T08:53:00Z",
@@ -230,6 +230,27 @@
         "name": "Space Launch Complex 40",
         "location": {
           "name": "Cape Canaveral SFS, FL, USA",
+          "country_code": "USA"
+        }
+      }
+    },
+    {
+      "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
+      "name": "Falcon 9 Block 5 | Starlink Group 15-21",
+      "net": "2026-12-19T16:35:00Z",
+      "mission": {
+        "name": "Starlink Group 15-21"
+      },
+      "rocket": {
+        "configuration": {
+          "full_name": "Falcon 9 Block 5",
+          "name": "Falcon 9"
+        }
+      },
+      "pad": {
+        "name": "Space Launch Complex 4E",
+        "location": {
+          "name": "Vandenberg SFB, CA, USA",
           "country_code": "USA"
         }
       }
@@ -258,7 +279,7 @@
     {
       "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
       "name": "Falcon 9 Block 5 | Starlink Group 15-19",
-      "net": "2026-12-21T20:30:00Z",
+      "net": "2026-12-22T00:00:00Z",
       "mission": {
         "name": "Starlink Group 15-19"
       },
@@ -594,25 +615,6 @@
     {
       "id": "0196fba7-dd6c-4ba0-bf71-e1460930ffde",
       "name": "HASTE | Leidos-4",
-      "net": "2026-12-31T00:00:00Z",
-      "mission": null,
-      "rocket": {
-        "configuration": {
-          "full_name": "Electron",
-          "name": "Electron"
-        }
-      },
-      "pad": {
-        "name": "Rocket Lab Launch Complex 2 (Launch Area 0 C)",
-        "location": {
-          "name": "Wallops Flight Facility, Virginia, USA",
-          "country_code": "USA"
-        }
-      }
-    },
-    {
-      "id": "71489c66-8ecd-4610-9847-3620a543fd75",
-      "name": "HASTE | Leidos-5",
       "net": "2026-12-31T00:00:00Z",
       "mission": null,
       "rocket": {
