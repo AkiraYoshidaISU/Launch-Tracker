@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T08:54:01.097Z",
+  "generated_at": "2026-12-13T00:47:04.728Z",
   "source": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=30&hide_recent_previous=true",
   "result_count": 30,
   "results": [
@@ -424,27 +424,6 @@
       }
     },
     {
-      "id": "3b94ad50-3505-496e-8a95-b0bc4c0dadc6",
-      "name": "Themis Demonstrator | T1H-1",
-      "net": "2026-12-31T00:00:00Z",
-      "mission": {
-        "name": "T1H-1"
-      },
-      "rocket": {
-        "configuration": {
-          "full_name": "Themis Demonstrator",
-          "name": "Themis Demonstrator"
-        }
-      },
-      "pad": {
-        "name": "Launch Complex 3B",
-        "location": {
-          "name": "Esrange Space Center",
-          "country_code": "SWE"
-        }
-      }
-    },
-    {
       "id": "f9a8c9f6-5dc4-4e83-9876-2a51140ec806",
       "name": "Electron | iQPS Launch 11",
       "net": "2026-12-31T00:00:00Z",
@@ -626,6 +605,27 @@
         "location": {
           "name": "Jiuquan Satellite Launch Center, People's Republic of China",
           "country_code": "CHN"
+        }
+      }
+    },
+    {
+      "id": "9e27a1ed-e81a-4918-b32b-0380cf3a9f8f",
+      "name": "Mir | Demo Flight",
+      "net": "2026-12-31T00:00:00Z",
+      "mission": {
+        "name": "Demo Flight"
+      },
+      "rocket": {
+        "configuration": {
+          "full_name": "Mir",
+          "name": "Mir"
+        }
+      },
+      "pad": {
+        "name": "ADD Offshore launch platform",
+        "location": {
+          "name": "Sea Launch",
+          "country_code": "???"
         }
       }
     }
