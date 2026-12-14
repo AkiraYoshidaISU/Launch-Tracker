@@ -1,29 +1,8 @@
 {
-  "generated_at": "2026-12-13T14:00:48.280Z",
+  "generated_at": "2026-12-14T05:10:44.953Z",
   "source": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=30&hide_recent_previous=true",
   "result_count": 30,
   "results": [
-    {
-      "id": "204d06d4-dc38-4551-9f8b-129db30504c5",
-      "name": "Falcon 9 Block 5 | USSF-321",
-      "net": "2026-12-14T02:10:58Z",
-      "mission": {
-        "name": "USSF-321"
-      },
-      "rocket": {
-        "configuration": {
-          "full_name": "Falcon 9 Block 5",
-          "name": "Falcon 9"
-        }
-      },
-      "pad": {
-        "name": "Space Launch Complex 4E",
-        "location": {
-          "name": "Vandenberg SFB, CA, USA",
-          "country_code": "USA"
-        }
-      }
-    },
     {
       "id": "5ce59e3a-c343-430f-ae4e-e608ba536754",
       "name": "Long March 12 | SatNet LEO Group TBD?",
@@ -69,7 +48,7 @@
     {
       "id": "04522dea-1450-48f5-bc9d-2d7f1e637f9b",
       "name": "HASTE | Blizzard",
-      "net": "2026-12-14T17:30:00Z",
+      "net": "2026-12-15T17:30:00Z",
       "mission": {
         "name": "Blizzard"
       },
@@ -90,7 +69,7 @@
     {
       "id": "987c220c-0e1f-41ed-95b4-5980efa8e907",
       "name": "Kinetica 1 | Unknown Payload",
-      "net": "2026-12-15T03:15:00Z",
+      "net": "2026-12-16T03:15:00Z",
       "mission": {
         "name": "Unknown Payload"
       },
@@ -626,6 +605,27 @@
         "location": {
           "name": "Sea Launch",
           "country_code": "???"
+        }
+      }
+    },
+    {
+      "id": "a8d8d683-3ab0-40ab-beb0-e66bb55afd91",
+      "name": "Nebula-1 | Demo Flight",
+      "net": "2026-12-31T00:00:00Z",
+      "mission": {
+        "name": "Demo Flight"
+      },
+      "rocket": {
+        "configuration": {
+          "full_name": "Nebula-1",
+          "name": "Nebula-1"
+        }
+      },
+      "pad": {
+        "name": "Land Launch Pad 1",
+        "location": {
+          "name": "Haiyang Oriental Spaceport",
+          "country_code": "CHN"
         }
       }
     }
