@@ -1,33 +1,12 @@
 {
-  "generated_at": "2026-12-16T07:49:51.932Z",
+  "generated_at": "2026-12-16T18:33:33.305Z",
   "source": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=30&hide_recent_previous=true",
   "result_count": 30,
   "results": [
     {
-      "id": "04522dea-1450-48f5-bc9d-2d7f1e637f9b",
-      "name": "HASTE | Blizzard",
-      "net": "2026-12-16T17:30:00Z",
-      "mission": {
-        "name": "Blizzard"
-      },
-      "rocket": {
-        "configuration": {
-          "full_name": "Electron",
-          "name": "Electron"
-        }
-      },
-      "pad": {
-        "name": "Rocket Lab Launch Complex 2 (Launch Area 0 C)",
-        "location": {
-          "name": "Wallops Flight Facility, Virginia, USA",
-          "country_code": "USA"
-        }
-      }
-    },
-    {
       "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
       "name": "Falcon 9 Block 5 | USSF-491",
-      "net": "2026-12-17T02:21:00Z",
+      "net": "2026-12-17T02:25:37Z",
       "mission": {
         "name": "USSF-491"
       },
@@ -626,6 +605,27 @@
         "location": {
           "name": "Cape Canaveral SFS, FL, USA",
           "country_code": "USA"
+        }
+      }
+    },
+    {
+      "id": "7149bbf6-bf27-4115-bb19-8c7c7b93fad9",
+      "name": "KAIROS | JSDF SDA Demonstration satellite",
+      "net": "2027-01-22T06:00:00Z",
+      "mission": {
+        "name": "JSDF SDA Demonstration satellite"
+      },
+      "rocket": {
+        "configuration": {
+          "full_name": "Kii-based Advanced & Instant ROcket System",
+          "name": "KAIROS"
+        }
+      },
+      "pad": {
+        "name": "Space One Launch Pad",
+        "location": {
+          "name": "Spaceport Kii, Japan",
+          "country_code": "JPN"
         }
       }
     }
