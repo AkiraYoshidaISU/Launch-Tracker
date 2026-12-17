@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T13:54:59.103Z",
+  "generated_at": "2026-12-17T18:46:23.747Z",
   "source": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=30&hide_recent_previous=true",
   "result_count": 30,
   "results": [
@@ -569,7 +569,7 @@
     {
       "id": "07e945c1-2ec6-4d29-a500-1afbe920440f",
       "name": "Atlas V N22 | Starliner-1",
-      "net": "2027-01-14T00:00:00Z",
+      "net": "2027-01-19T19:35:00Z",
       "mission": {
         "name": "Starliner-1"
       },
