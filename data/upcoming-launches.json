@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T18:46:23.747Z",
+  "generated_at": "2026-12-17T22:37:45.756Z",
   "source": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=30&hide_recent_previous=true",
   "result_count": 30,
   "results": [
@@ -111,7 +111,7 @@
     {
       "id": "b6d8c3ba-e676-4366-b3fe-5769486a91ce",
       "name": "Long March 8A | SatNet LEO Group TBD?",
-      "net": "2026-12-20T23:00:00Z",
+      "net": "2026-12-21T00:40:00Z",
       "mission": {
         "name": "SatNet LEO Group TBD?"
       },
@@ -147,6 +147,27 @@
         "location": {
           "name": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
           "country_code": "NZL"
+        }
+      }
+    },
+    {
+      "id": "ee7f3050-0123-4b3b-a7c7-514a9745f8fb",
+      "name": "Kuaizhou 11 | Unknown Payload",
+      "net": "2026-12-21T18:35:00Z",
+      "mission": {
+        "name": "Unknown Payload"
+      },
+      "rocket": {
+        "configuration": {
+          "full_name": "Kuaizhou 11",
+          "name": "Kuaizhou 11"
+        }
+      },
+      "pad": {
+        "name": "Launch Area 95A",
+        "location": {
+          "name": "Jiuquan Satellite Launch Center, People's Republic of China",
+          "country_code": "CHN"
         }
       }
     },
@@ -189,6 +210,69 @@
         "location": {
           "name": "Guiana Space Centre, French Guiana",
           "country_code": "GUF"
+        }
+      }
+    },
+    {
+      "id": "113d7d42-1e9d-4431-87a7-ccdf61580f4e",
+      "name": "Long March 2C | Unknown Payload",
+      "net": "2026-12-24T14:25:00Z",
+      "mission": {
+        "name": "Unknown Payload"
+      },
+      "rocket": {
+        "configuration": {
+          "full_name": "Long March 2C",
+          "name": "Long March 2C"
+        }
+      },
+      "pad": {
+        "name": "Launch Complex 3 (LC-3/LA-1)",
+        "location": {
+          "name": "Xichang Satellite Launch Center, People's Republic of China",
+          "country_code": "CHN"
+        }
+      }
+    },
+    {
+      "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
+      "name": "Long March 4B | Unknown Payload",
+      "net": "2026-12-26T10:00:00Z",
+      "mission": {
+        "name": "Unknown Payload"
+      },
+      "rocket": {
+        "configuration": {
+          "full_name": "Long March 4B",
+          "name": "Long March 4B"
+        }
+      },
+      "pad": {
+        "name": "Launch Area 94 (SLS-2 / 603)",
+        "location": {
+          "name": "Jiuquan Satellite Launch Center, People's Republic of China",
+          "country_code": "CHN"
+        }
+      }
+    },
+    {
+      "id": "2827cda3-4066-4607-a3f5-2baac564cafd",
+      "name": "Long March 12 | SatNet LEO Group TBD?",
+      "net": "2026-12-28T20:00:00Z",
+      "mission": {
+        "name": "SatNet LEO Group TBD?"
+      },
+      "rocket": {
+        "configuration": {
+          "full_name": "Long March 12",
+          "name": "Long March 12"
+        }
+      },
+      "pad": {
+        "name": "Commercial LC-2",
+        "location": {
+          "name": "Wenchang Space Launch Site, People's Republic of China",
+          "country_code": "CHN"
         }
       }
     },
@@ -361,27 +445,6 @@
       }
     },
     {
-      "id": "4ca86de3-2ff8-4fd3-a22c-35b7fc618610",
-      "name": "Gravity-2 | Demo Flight",
-      "net": "2026-12-31T00:00:00Z",
-      "mission": {
-        "name": "Demo Flight"
-      },
-      "rocket": {
-        "configuration": {
-          "full_name": "Gravity-2",
-          "name": "Gravity-2"
-        }
-      },
-      "pad": {
-        "name": "Unknown launch location",
-        "location": {
-          "name": "Haiyang Oriental Spaceport",
-          "country_code": "CHN"
-        }
-      }
-    },
-    {
       "id": "0196fba7-dd6c-4ba0-bf71-e1460930ffde",
       "name": "HASTE | Leidos-4",
       "net": "2026-12-31T00:00:00Z",
@@ -416,48 +479,6 @@
         "location": {
           "name": "Wallops Flight Facility, Virginia, USA",
           "country_code": "USA"
-        }
-      }
-    },
-    {
-      "id": "84f8dd64-8146-45e1-b34c-7df662a59c65",
-      "name": "Hyperbola-3 | Demo Flight",
-      "net": "2026-12-31T00:00:00Z",
-      "mission": {
-        "name": "Demo Flight"
-      },
-      "rocket": {
-        "configuration": {
-          "full_name": "Hyperbola-3",
-          "name": "Hyperbola-3"
-        }
-      },
-      "pad": {
-        "name": "Commercial LC-2",
-        "location": {
-          "name": "Wenchang Space Launch Site, People's Republic of China",
-          "country_code": "CHN"
-        }
-      }
-    },
-    {
-      "id": "8d2a11e2-51e3-4841-a616-d41589373025",
-      "name": "Long March 10A | Demo Flight",
-      "net": "2026-12-31T00:00:00Z",
-      "mission": {
-        "name": "Demo Flight"
-      },
-      "rocket": {
-        "configuration": {
-          "full_name": "Long March 10A",
-          "name": "Long March 10A"
-        }
-      },
-      "pad": {
-        "name": "301",
-        "location": {
-          "name": "Wenchang Space Launch Site, People's Republic of China",
-          "country_code": "CHN"
         }
       }
     },
@@ -500,27 +521,6 @@
         "location": {
           "name": "Sea Launch",
           "country_code": "???"
-        }
-      }
-    },
-    {
-      "id": "a8d8d683-3ab0-40ab-beb0-e66bb55afd91",
-      "name": "Nebula-1 | Demo Flight",
-      "net": "2026-12-31T00:00:00Z",
-      "mission": {
-        "name": "Demo Flight"
-      },
-      "rocket": {
-        "configuration": {
-          "full_name": "Nebula-1",
-          "name": "Nebula-1"
-        }
-      },
-      "pad": {
-        "name": "Land Launch Pad 1",
-        "location": {
-          "name": "Haiyang Oriental Spaceport",
-          "country_code": "CHN"
         }
       }
     },
