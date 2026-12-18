@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T19:23:42.434Z",
+  "generated_at": "2026-12-18T23:15:13.220Z",
   "source": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=30&hide_recent_previous=true",
   "result_count": 30,
   "results": [
@@ -21,6 +21,27 @@
         "location": {
           "name": "Cape Canaveral SFS, FL, USA",
           "country_code": "USA"
+        }
+      }
+    },
+    {
+      "id": "22e117bf-041c-49d5-9d09-7b180036e143",
+      "name": "Ariane 62 | Metop-SG B1",
+      "net": "2026-12-20T00:36:00Z",
+      "mission": {
+        "name": "Metop-SG B1"
+      },
+      "rocket": {
+        "configuration": {
+          "full_name": "Ariane 62",
+          "name": "Ariane 62"
+        }
+      },
+      "pad": {
+        "name": "Ariane Launch Area 4",
+        "location": {
+          "name": "Guiana Space Centre, French Guiana",
+          "country_code": "GUF"
         }
       }
     },
@@ -105,27 +126,6 @@
         "location": {
           "name": "Jiuquan Satellite Launch Center, People's Republic of China",
           "country_code": "CHN"
-        }
-      }
-    },
-    {
-      "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
-      "name": "Electron | LOXSAT 1",
-      "net": "2026-12-22T01:45:00Z",
-      "mission": {
-        "name": "LOXSAT 1"
-      },
-      "rocket": {
-        "configuration": {
-          "full_name": "Electron",
-          "name": "Electron"
-        }
-      },
-      "pad": {
-        "name": "Unknown Pad",
-        "location": {
-          "name": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-          "country_code": "NZL"
         }
       }
     },
@@ -236,10 +236,10 @@
     },
     {
       "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
-      "name": "Falcon 9 Block 5 | USSF-xxx (\"R-9\")",
+      "name": "Falcon 9 Block 5 | USSF-494",
       "net": "2026-12-28T01:48:00Z",
       "mission": {
-        "name": "USSF-xxx (\"R-9\")"
+        "name": "USSF-494"
       },
       "rocket": {
         "configuration": {
@@ -277,23 +277,23 @@
       }
     },
     {
-      "id": "22e117bf-041c-49d5-9d09-7b180036e143",
-      "name": "Ariane 62 | Metop-SG B1",
+      "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
+      "name": "Electron | LOXSAT 1",
       "net": "2026-12-31T00:00:00Z",
       "mission": {
-        "name": "Metop-SG B1"
+        "name": "LOXSAT 1"
       },
       "rocket": {
         "configuration": {
-          "full_name": "Ariane 62",
-          "name": "Ariane 62"
+          "full_name": "Electron",
+          "name": "Electron"
         }
       },
       "pad": {
-        "name": "Ariane Launch Area 4",
+        "name": "Unknown Pad",
         "location": {
-          "name": "Guiana Space Centre, French Guiana",
-          "country_code": "GUF"
+          "name": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+          "country_code": "NZL"
         }
       }
     },
