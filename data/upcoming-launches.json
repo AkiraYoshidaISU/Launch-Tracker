@@ -1,29 +1,8 @@
 {
-  "generated_at": "2026-12-17T22:37:45.756Z",
+  "generated_at": "2026-12-18T01:52:57.011Z",
   "source": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=30&hide_recent_previous=true",
   "result_count": 30,
   "results": [
-    {
-      "id": "22e117bf-041c-49d5-9d09-7b180036e143",
-      "name": "Ariane 62 | Metop-SG B1",
-      "net": "2026-12-18T00:36:00Z",
-      "mission": {
-        "name": "Metop-SG B1"
-      },
-      "rocket": {
-        "configuration": {
-          "full_name": "Ariane 62",
-          "name": "Ariane 62"
-        }
-      },
-      "pad": {
-        "name": "Ariane Launch Area 4",
-        "location": {
-          "name": "Guiana Space Centre, French Guiana",
-          "country_code": "GUF"
-        }
-      }
-    },
     {
       "id": "71b49ac5-941f-4804-9943-e9346877914a",
       "name": "Long March 6A | Unknown Payload",
@@ -42,6 +21,27 @@
         "location": {
           "name": "Taiyuan Satellite Launch Center, People's Republic of China",
           "country_code": "CHN"
+        }
+      }
+    },
+    {
+      "id": "22e117bf-041c-49d5-9d09-7b180036e143",
+      "name": "Ariane 62 | Metop-SG B1",
+      "net": "2026-12-19T00:37:05Z",
+      "mission": {
+        "name": "Metop-SG B1"
+      },
+      "rocket": {
+        "configuration": {
+          "full_name": "Ariane 62",
+          "name": "Ariane 62"
+        }
+      },
+      "pad": {
+        "name": "Ariane Launch Area 4",
+        "location": {
+          "name": "Guiana Space Centre, French Guiana",
+          "country_code": "GUF"
         }
       }
     },
@@ -69,7 +69,7 @@
     {
       "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
       "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-      "net": "2026-12-19T16:35:00Z",
+      "net": "2026-12-20T20:45:00Z",
       "mission": {
         "name": "Starlink Group 15-21"
       },
@@ -130,27 +130,6 @@
       }
     },
     {
-      "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
-      "name": "Electron | LOXSAT 1",
-      "net": "2026-12-21T01:45:00Z",
-      "mission": {
-        "name": "LOXSAT 1"
-      },
-      "rocket": {
-        "configuration": {
-          "full_name": "Electron",
-          "name": "Electron"
-        }
-      },
-      "pad": {
-        "name": "Unknown Pad",
-        "location": {
-          "name": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-          "country_code": "NZL"
-        }
-      }
-    },
-    {
       "id": "ee7f3050-0123-4b3b-a7c7-514a9745f8fb",
       "name": "Kuaizhou 11 | Unknown Payload",
       "net": "2026-12-21T18:35:00Z",
@@ -168,6 +147,27 @@
         "location": {
           "name": "Jiuquan Satellite Launch Center, People's Republic of China",
           "country_code": "CHN"
+        }
+      }
+    },
+    {
+      "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
+      "name": "Electron | LOXSAT 1",
+      "net": "2026-12-22T01:45:00Z",
+      "mission": {
+        "name": "LOXSAT 1"
+      },
+      "rocket": {
+        "configuration": {
+          "full_name": "Electron",
+          "name": "Electron"
+        }
+      },
+      "pad": {
+        "name": "Unknown Pad",
+        "location": {
+          "name": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+          "country_code": "NZL"
         }
       }
     },
