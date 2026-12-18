@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T01:52:57.011Z",
+  "generated_at": "2026-12-18T07:34:44.673Z",
   "source": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=30&hide_recent_previous=true",
   "result_count": 30,
   "results": [
@@ -251,6 +251,27 @@
         "name": "Launch Area 94 (SLS-2 / 603)",
         "location": {
           "name": "Jiuquan Satellite Launch Center, People's Republic of China",
+          "country_code": "CHN"
+        }
+      }
+    },
+    {
+      "id": "fa12ae06-9a43-447b-836b-977e5a3fdc97",
+      "name": "Smart Dragon 3 | Unknown Payload",
+      "net": "2026-12-27T00:00:00Z",
+      "mission": {
+        "name": "Unknown Payload"
+      },
+      "rocket": {
+        "configuration": {
+          "full_name": "Smart Dragon 3",
+          "name": "Smart Dragon 3"
+        }
+      },
+      "pad": {
+        "name": "Rizhao offshore launch location",
+        "location": {
+          "name": "Haiyang Oriental Spaceport",
           "country_code": "CHN"
         }
       }
@@ -605,27 +626,6 @@
         "location": {
           "name": "Spaceport Kii, Japan",
           "country_code": "JPN"
-        }
-      }
-    },
-    {
-      "id": "0d6ad64c-3aed-4041-b095-e1d951bc6d29",
-      "name": "Electron | Aspera",
-      "net": "2027-01-29T00:00:00Z",
-      "mission": {
-        "name": "Aspera"
-      },
-      "rocket": {
-        "configuration": {
-          "full_name": "Electron",
-          "name": "Electron"
-        }
-      },
-      "pad": {
-        "name": "Unknown Pad",
-        "location": {
-          "name": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-          "country_code": "NZL"
         }
       }
     }
