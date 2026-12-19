@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T13:27:16.527Z",
+  "generated_at": "2026-12-19T17:46:01.490Z",
   "source": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=30&hide_recent_previous=true",
   "result_count": 30,
   "results": [
@@ -458,7 +458,28 @@
         }
       },
       "pad": {
-        "name": "Unknown Pad",
+        "name": "Space Launch Complex 40",
+        "location": {
+          "name": "Cape Canaveral SFS, FL, USA",
+          "country_code": "USA"
+        }
+      }
+    },
+    {
+      "id": "602dd99f-c8da-43cb-b984-424ce57a50de",
+      "name": "Falcon 9 Block 5 | Amazon Leo (LF-06)",
+      "net": "2027-01-31T00:00:00Z",
+      "mission": {
+        "name": "Amazon Leo (LF-06)"
+      },
+      "rocket": {
+        "configuration": {
+          "full_name": "Falcon 9 Block 5",
+          "name": "Falcon 9"
+        }
+      },
+      "pad": {
+        "name": "Space Launch Complex 40",
         "location": {
           "name": "Cape Canaveral SFS, FL, USA",
           "country_code": "USA"
@@ -609,27 +630,6 @@
         "location": {
           "name": "Wallops Flight Facility, Virginia, USA",
           "country_code": "USA"
-        }
-      }
-    },
-    {
-      "id": "cb0c27fd-496c-4f74-aa04-9c0e5af33e3c",
-      "name": "Epsilon S | Demo Flight",
-      "net": "2027-02-01T03:30:00Z",
-      "mission": {
-        "name": "Demo Flight"
-      },
-      "rocket": {
-        "configuration": {
-          "full_name": "Epsilon S",
-          "name": "Epsilon S"
-        }
-      },
-      "pad": {
-        "name": "Mu Center",
-        "location": {
-          "name": "Uchinoura Space Center, Japan",
-          "country_code": "JPN"
         }
       }
     }
