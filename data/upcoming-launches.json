@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T00:54:23.528Z",
+  "generated_at": "2026-12-22T07:12:43.080Z",
   "source": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=30&hide_recent_previous=true",
   "result_count": 30,
   "results": [
@@ -88,6 +88,27 @@
       }
     },
     {
+      "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
+      "name": "Electron | BlackSky Gen-3 7",
+      "net": "2026-12-26T05:15:00Z",
+      "mission": {
+        "name": "BlackSky Gen-3 7"
+      },
+      "rocket": {
+        "configuration": {
+          "full_name": "Electron",
+          "name": "Electron"
+        }
+      },
+      "pad": {
+        "name": "Unknown Pad",
+        "location": {
+          "name": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+          "country_code": "NZL"
+        }
+      }
+    },
+    {
       "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
       "name": "Vega-C | IRIDE 1",
       "net": "2026-12-26T09:44:25Z",
@@ -131,10 +152,10 @@
     },
     {
       "id": "fa12ae06-9a43-447b-836b-977e5a3fdc97",
-      "name": "Smart Dragon 3 | Unknown Payload",
-      "net": "2026-12-27T00:00:00Z",
+      "name": "Smart Dragon 3 | Geely Constellation Group 07?",
+      "net": "2026-12-27T00:50:00Z",
       "mission": {
-        "name": "Unknown Payload"
+        "name": "Geely Constellation Group 07?"
       },
       "rocket": {
         "configuration": {
@@ -143,7 +164,7 @@
         }
       },
       "pad": {
-        "name": "Rizhao offshore launch location",
+        "name": "Haiyang offshore launch location",
         "location": {
           "name": "Haiyang Oriental Spaceport",
           "country_code": "CHN"
@@ -210,27 +231,6 @@
         "location": {
           "name": "Vandenberg SFB, CA, USA",
           "country_code": "USA"
-        }
-      }
-    },
-    {
-      "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
-      "name": "Electron | BlackSky Gen-3 7",
-      "net": "2026-12-31T00:00:00Z",
-      "mission": {
-        "name": "BlackSky Gen-3 7"
-      },
-      "rocket": {
-        "configuration": {
-          "full_name": "Electron",
-          "name": "Electron"
-        }
-      },
-      "pad": {
-        "name": "Unknown Pad",
-        "location": {
-          "name": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-          "country_code": "NZL"
         }
       }
     },
@@ -594,7 +594,7 @@
     {
       "id": "2cbdca30-7ede-47c3-bc09-61edc815dfb8",
       "name": "H3-22 | JSDF SDA satellite",
-      "net": "2027-02-27T00:00:00Z",
+      "net": "2027-02-27T06:50:00Z",
       "mission": {
         "name": "JSDF SDA satellite"
       },
