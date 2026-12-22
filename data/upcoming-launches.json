@@ -1,54 +1,12 @@
 {
-  "generated_at": "2026-12-21T18:02:34.951Z",
+  "generated_at": "2026-12-22T00:54:23.528Z",
   "source": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=30&hide_recent_previous=true",
   "result_count": 30,
   "results": [
     {
-      "id": "ee7f3050-0123-4b3b-a7c7-514a9745f8fb",
-      "name": "Kuaizhou 11 | Unknown Payload",
-      "net": "2026-12-21T18:35:00Z",
-      "mission": {
-        "name": "Unknown Payload"
-      },
-      "rocket": {
-        "configuration": {
-          "full_name": "Kuaizhou 11",
-          "name": "Kuaizhou 11"
-        }
-      },
-      "pad": {
-        "name": "Launch Area 95A",
-        "location": {
-          "name": "Jiuquan Satellite Launch Center, People's Republic of China",
-          "country_code": "CHN"
-        }
-      }
-    },
-    {
-      "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
-      "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
-      "net": "2026-12-21T21:01:35Z",
-      "mission": {
-        "name": "Starlink Group 31-3 (Starship Flight 16)"
-      },
-      "rocket": {
-        "configuration": {
-          "full_name": "Starship V3",
-          "name": "Starship"
-        }
-      },
-      "pad": {
-        "name": "Orbital Launch Pad 2",
-        "location": {
-          "name": "SpaceX Starbase, TX, USA",
-          "country_code": "USA"
-        }
-      }
-    },
-    {
       "id": "22e117bf-041c-49d5-9d09-7b180036e143",
       "name": "Ariane 62 | Metop-SG B1",
-      "net": "2026-12-22T00:36:00Z",
+      "net": "2026-12-23T00:36:00Z",
       "mission": {
         "name": "Metop-SG B1"
       },
@@ -84,27 +42,6 @@
         "location": {
           "name": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
           "country_code": "NZL"
-        }
-      }
-    },
-    {
-      "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
-      "name": "Vega-C | IRIDE 1",
-      "net": "2026-12-23T09:44:25Z",
-      "mission": {
-        "name": "IRIDE 1"
-      },
-      "rocket": {
-        "configuration": {
-          "full_name": "Vega-C",
-          "name": "Vega-C"
-        }
-      },
-      "pad": {
-        "name": "Ariane Launch Area 1 (ELV)",
-        "location": {
-          "name": "Guiana Space Centre, French Guiana",
-          "country_code": "GUF"
         }
       }
     },
@@ -147,6 +84,27 @@
         "location": {
           "name": "Xichang Satellite Launch Center, People's Republic of China",
           "country_code": "CHN"
+        }
+      }
+    },
+    {
+      "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
+      "name": "Vega-C | IRIDE 1",
+      "net": "2026-12-26T09:44:25Z",
+      "mission": {
+        "name": "IRIDE 1"
+      },
+      "rocket": {
+        "configuration": {
+          "full_name": "Vega-C",
+          "name": "Vega-C"
+        }
+      },
+      "pad": {
+        "name": "Ariane Launch Area 1 (ELV)",
+        "location": {
+          "name": "Guiana Space Centre, French Guiana",
+          "country_code": "GUF"
         }
       }
     },
@@ -630,6 +588,48 @@
         "location": {
           "name": "Vandenberg SFB, CA, USA",
           "country_code": "USA"
+        }
+      }
+    },
+    {
+      "id": "2cbdca30-7ede-47c3-bc09-61edc815dfb8",
+      "name": "H3-22 | JSDF SDA satellite",
+      "net": "2027-02-27T00:00:00Z",
+      "mission": {
+        "name": "JSDF SDA satellite"
+      },
+      "rocket": {
+        "configuration": {
+          "full_name": "H3-22",
+          "name": "H3-22"
+        }
+      },
+      "pad": {
+        "name": "Yoshinobu Launch Complex LP-2",
+        "location": {
+          "name": "Tanegashima Space Center, Japan",
+          "country_code": "JPN"
+        }
+      }
+    },
+    {
+      "id": "0b85fcca-5252-48d7-9ccb-c10b1da9d183",
+      "name": "Ariane 62 | Galileo L15 (FOC FM28 & FM31)",
+      "net": "2027-02-28T00:00:00Z",
+      "mission": {
+        "name": "Galileo L15 (FOC FM28 & FM31)"
+      },
+      "rocket": {
+        "configuration": {
+          "full_name": "Ariane 62",
+          "name": "Ariane 62"
+        }
+      },
+      "pad": {
+        "name": "Ariane Launch Area 4",
+        "location": {
+          "name": "Guiana Space Centre, French Guiana",
+          "country_code": "GUF"
         }
       }
     }
