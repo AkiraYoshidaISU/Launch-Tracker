@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T06:50:26.727Z",
+  "generated_at": "2026-12-23T14:33:20.087Z",
   "source": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=30&hide_recent_previous=true",
   "result_count": 30,
   "results": [
@@ -130,27 +130,6 @@
       }
     },
     {
-      "id": "2827cda3-4066-4607-a3f5-2baac564cafd",
-      "name": "Long March 12 | SatNet LEO Group TBD?",
-      "net": "2026-12-28T20:00:00Z",
-      "mission": {
-        "name": "SatNet LEO Group TBD?"
-      },
-      "rocket": {
-        "configuration": {
-          "full_name": "Long March 12",
-          "name": "Long March 12"
-        }
-      },
-      "pad": {
-        "name": "Commercial LC-2",
-        "location": {
-          "name": "Wenchang Space Launch Site, People's Republic of China",
-          "country_code": "CHN"
-        }
-      }
-    },
-    {
       "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
       "name": "Falcon 9 Block 5 | Starlink Group 15-19",
       "net": "2026-12-30T18:21:00Z",
@@ -172,6 +151,27 @@
       }
     },
     {
+      "id": "82949491-5117-4e7c-8d48-10304d2868ca",
+      "name": "Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)",
+      "net": "2026-12-31T00:00:00Z",
+      "mission": {
+        "name": "Kosmos (EKS 7/Tundra 7?)"
+      },
+      "rocket": {
+        "configuration": {
+          "full_name": "Soyuz 2.1b Fregat",
+          "name": "Soyuz 2.1b/Fregat"
+        }
+      },
+      "pad": {
+        "name": "Unknown Pad",
+        "location": {
+          "name": "Plesetsk Cosmodrome, Russian Federation",
+          "country_code": "RUS"
+        }
+      }
+    },
+    {
       "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
       "name": "Vega-C | IRIDE 1",
       "net": "2026-12-31T00:00:00Z",
@@ -189,27 +189,6 @@
         "location": {
           "name": "Guiana Space Centre, French Guiana",
           "country_code": "GUF"
-        }
-      }
-    },
-    {
-      "id": "dc570565-4dcf-4ab9-8174-bf88efef477f",
-      "name": "Long March 12A | Flight 2",
-      "net": "2026-12-31T00:00:00Z",
-      "mission": {
-        "name": "Flight 2"
-      },
-      "rocket": {
-        "configuration": {
-          "full_name": "Long March 12A",
-          "name": "Long March 12A"
-        }
-      },
-      "pad": {
-        "name": "Long March 12 series Pad",
-        "location": {
-          "name": "Jiuquan Satellite Launch Center, People's Republic of China",
-          "country_code": "CHN"
         }
       }
     },
@@ -252,6 +231,27 @@
         "location": {
           "name": "Tanegashima Space Center, Japan",
           "country_code": "JPN"
+        }
+      }
+    },
+    {
+      "id": "2827cda3-4066-4607-a3f5-2baac564cafd",
+      "name": "Long March 12 | SatNet LEO Group TBD?",
+      "net": "2027-01-16T14:00:00Z",
+      "mission": {
+        "name": "SatNet LEO Group TBD?"
+      },
+      "rocket": {
+        "configuration": {
+          "full_name": "Long March 12",
+          "name": "Long March 12"
+        }
+      },
+      "pad": {
+        "name": "Commercial LC-2",
+        "location": {
+          "name": "Wenchang Space Launch Site, People's Republic of China",
+          "country_code": "CHN"
         }
       }
     },
