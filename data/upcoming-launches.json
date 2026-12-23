@@ -1,29 +1,8 @@
 {
-  "generated_at": "2026-12-23T00:56:21.680Z",
+  "generated_at": "2026-12-23T06:50:26.727Z",
   "source": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=30&hide_recent_previous=true",
   "result_count": 30,
   "results": [
-    {
-      "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
-      "name": "Electron | LOX'd & Loaded (LOXSAT 1)",
-      "net": "2026-12-23T04:45:00Z",
-      "mission": {
-        "name": "LOX'd & Loaded (LOXSAT 1)"
-      },
-      "rocket": {
-        "configuration": {
-          "full_name": "Electron",
-          "name": "Electron"
-        }
-      },
-      "pad": {
-        "name": "Rocket Lab Launch Complex 1B",
-        "location": {
-          "name": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-          "country_code": "NZL"
-        }
-      }
-    },
     {
       "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
       "name": "Falcon 9 Block 5 | Starlink Group 15-21",
@@ -630,6 +609,27 @@
         "location": {
           "name": "Guiana Space Centre, French Guiana",
           "country_code": "GUF"
+        }
+      }
+    },
+    {
+      "id": "3624047e-9891-420b-820f-7db4a7570383",
+      "name": "Falcon 9 Block 5 | SDA Tranche 2 Transport Layer G",
+      "net": "2027-02-28T00:00:00Z",
+      "mission": {
+        "name": "SDA Tranche 2 Transport Layer G"
+      },
+      "rocket": {
+        "configuration": {
+          "full_name": "Falcon 9 Block 5",
+          "name": "Falcon 9"
+        }
+      },
+      "pad": {
+        "name": "Space Launch Complex 4E",
+        "location": {
+          "name": "Vandenberg SFB, CA, USA",
+          "country_code": "USA"
         }
       }
     }
