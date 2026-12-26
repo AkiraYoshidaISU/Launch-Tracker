@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-26T16:44:11.664Z",
+  "generated_at": "2026-12-26T20:35:20.521Z",
   "source": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=30&hide_recent_previous=true",
   "result_count": 30,
   "results": [
     {
       "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
       "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-      "net": "2026-12-26T20:07:45Z",
+      "net": "2026-12-26T22:13:09Z",
       "mission": {
         "name": "Starlink Group 15-21"
       },
@@ -298,74 +298,11 @@
       }
     },
     {
-      "id": "de3d5d91-f115-4a86-b923-203a91a08735",
-      "name": "Falcon 9 Block 5 | Axiom Space Mission 5",
-      "net": "2027-01-31T00:00:00Z",
-      "mission": {
-        "name": "Axiom Space Mission 5"
-      },
-      "rocket": {
-        "configuration": {
-          "full_name": "Falcon 9 Block 5",
-          "name": "Falcon 9"
-        }
-      },
-      "pad": {
-        "name": "Space Launch Complex 40",
-        "location": {
-          "name": "Cape Canaveral SFS, FL, USA",
-          "country_code": "USA"
-        }
-      }
-    },
-    {
       "id": "56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49",
       "name": "Falcon 9 Block 5 | NROL-195",
       "net": "2027-01-31T00:00:00Z",
       "mission": {
         "name": "NROL-195"
-      },
-      "rocket": {
-        "configuration": {
-          "full_name": "Falcon 9 Block 5",
-          "name": "Falcon 9"
-        }
-      },
-      "pad": {
-        "name": "Space Launch Complex 4E",
-        "location": {
-          "name": "Vandenberg SFB, CA, USA",
-          "country_code": "USA"
-        }
-      }
-    },
-    {
-      "id": "542a51bb-2351-48b9-98c5-9db130fb4c29",
-      "name": "Falcon 9 Block 5 | SDA Tranche 2 Transport Layer C",
-      "net": "2027-01-31T00:00:00Z",
-      "mission": {
-        "name": "SDA Tranche 2 Transport Layer C"
-      },
-      "rocket": {
-        "configuration": {
-          "full_name": "Falcon 9 Block 5",
-          "name": "Falcon 9"
-        }
-      },
-      "pad": {
-        "name": "Unknown Pad",
-        "location": {
-          "name": "Cape Canaveral SFS, FL, USA",
-          "country_code": "USA"
-        }
-      }
-    },
-    {
-      "id": "5276b922-e440-466b-9b19-5851a2d67e75",
-      "name": "Falcon 9 Block 5 | SDA Tranche 2 Transport Layer F",
-      "net": "2027-01-31T00:00:00Z",
-      "mission": {
-        "name": "SDA Tranche 2 Transport Layer F"
       },
       "rocket": {
         "configuration": {
@@ -529,27 +466,6 @@
       }
     },
     {
-      "id": "3624047e-9891-420b-820f-7db4a7570383",
-      "name": "Falcon 9 Block 5 | SDA Tranche 2 Transport Layer G",
-      "net": "2027-02-28T00:00:00Z",
-      "mission": {
-        "name": "SDA Tranche 2 Transport Layer G"
-      },
-      "rocket": {
-        "configuration": {
-          "full_name": "Falcon 9 Block 5",
-          "name": "Falcon 9"
-        }
-      },
-      "pad": {
-        "name": "Space Launch Complex 4E",
-        "location": {
-          "name": "Vandenberg SFB, CA, USA",
-          "country_code": "USA"
-        }
-      }
-    },
-    {
       "id": "8d066e3a-ed12-4997-a5f4-3bc13cf5c8a2",
       "name": "Falcon 9 Block 5 | SICRAL 3A",
       "net": "2027-02-28T00:00:00Z",
@@ -630,6 +546,90 @@
         "location": {
           "name": "Cape Canaveral SFS, FL, USA",
           "country_code": "USA"
+        }
+      }
+    },
+    {
+      "id": "526b4a0f-f0c9-4a20-9066-e9fc8c79307b",
+      "name": "Ariane 62 Block 2 | PLATO",
+      "net": "2027-03-31T00:00:00Z",
+      "mission": {
+        "name": "PLATO"
+      },
+      "rocket": {
+        "configuration": {
+          "full_name": "Ariane 62 Block 2",
+          "name": "Ariane 62"
+        }
+      },
+      "pad": {
+        "name": "Ariane Launch Area 4",
+        "location": {
+          "name": "Guiana Space Centre, French Guiana",
+          "country_code": "GUF"
+        }
+      }
+    },
+    {
+      "id": "a5556e79-a01f-48c6-b822-69bbadb4460d",
+      "name": "Falcon 9 Block 5 | Crew-14",
+      "net": "2027-03-31T00:00:00Z",
+      "mission": {
+        "name": "Crew-14"
+      },
+      "rocket": {
+        "configuration": {
+          "full_name": "Falcon 9 Block 5",
+          "name": "Falcon 9"
+        }
+      },
+      "pad": {
+        "name": "Space Launch Complex 40",
+        "location": {
+          "name": "Cape Canaveral SFS, FL, USA",
+          "country_code": "USA"
+        }
+      }
+    },
+    {
+      "id": "0c69c87a-a253-4cdd-b83f-f434ff0f666b",
+      "name": "Soyuz 2.1a | Soyuz MS-30",
+      "net": "2027-03-31T00:00:00Z",
+      "mission": {
+        "name": "Soyuz MS-30"
+      },
+      "rocket": {
+        "configuration": {
+          "full_name": "Soyuz 2.1a",
+          "name": "Soyuz 2.1a"
+        }
+      },
+      "pad": {
+        "name": "31/6",
+        "location": {
+          "name": "Baikonur Cosmodrome, Republic of Kazakhstan",
+          "country_code": "KAZ"
+        }
+      }
+    },
+    {
+      "id": "c73425e7-d668-4b80-b123-39cff09b31d7",
+      "name": "Ariane 62 | Galileo L16 (FOC FM29 & FM30)",
+      "net": "2027-03-31T00:00:00Z",
+      "mission": {
+        "name": "Galileo L16 (FOC FM29 & FM30)"
+      },
+      "rocket": {
+        "configuration": {
+          "full_name": "Ariane 62",
+          "name": "Ariane 62"
+        }
+      },
+      "pad": {
+        "name": "Ariane Launch Area 4",
+        "location": {
+          "name": "Guiana Space Centre, French Guiana",
+          "country_code": "GUF"
         }
       }
     }
