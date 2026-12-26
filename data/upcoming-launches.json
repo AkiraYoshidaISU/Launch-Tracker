@@ -1,33 +1,12 @@
 {
-  "generated_at": "2026-12-26T10:51:24.423Z",
+  "generated_at": "2026-12-26T16:44:11.664Z",
   "source": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=30&hide_recent_previous=true",
   "result_count": 30,
   "results": [
     {
-      "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
-      "name": "Long March 4B | Unknown Payload",
-      "net": "2026-12-26T11:40:00Z",
-      "mission": {
-        "name": "Unknown Payload"
-      },
-      "rocket": {
-        "configuration": {
-          "full_name": "Long March 4B",
-          "name": "Long March 4B"
-        }
-      },
-      "pad": {
-        "name": "Launch Area 94 (SLS-2 / 603)",
-        "location": {
-          "name": "Jiuquan Satellite Launch Center, People's Republic of China",
-          "country_code": "CHN"
-        }
-      }
-    },
-    {
       "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
       "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-      "net": "2026-12-26T20:00:00Z",
+      "net": "2026-12-26T20:07:45Z",
       "mission": {
         "name": "Starlink Group 15-21"
       },
@@ -126,27 +105,6 @@
         "location": {
           "name": "Vandenberg SFB, CA, USA",
           "country_code": "USA"
-        }
-      }
-    },
-    {
-      "id": "82949491-5117-4e7c-8d48-10304d2868ca",
-      "name": "Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)",
-      "net": "2026-12-31T00:00:00Z",
-      "mission": {
-        "name": "Kosmos (EKS 7/Tundra 7?)"
-      },
-      "rocket": {
-        "configuration": {
-          "full_name": "Soyuz 2.1b Fregat",
-          "name": "Soyuz 2.1b/Fregat"
-        }
-      },
-      "pad": {
-        "name": "Unknown Pad",
-        "location": {
-          "name": "Plesetsk Cosmodrome, Russian Federation",
-          "country_code": "RUS"
         }
       }
     },
@@ -424,27 +382,6 @@
       }
     },
     {
-      "id": "d3bd7fb2-fac6-49fc-ae52-cee07d2fde67",
-      "name": "Falcon Heavy | Griffin Mission One",
-      "net": "2027-01-31T00:00:00Z",
-      "mission": {
-        "name": "Griffin Mission One"
-      },
-      "rocket": {
-        "configuration": {
-          "full_name": "Falcon Heavy",
-          "name": "Falcon Heavy"
-        }
-      },
-      "pad": {
-        "name": "Launch Complex 39A",
-        "location": {
-          "name": "Kennedy Space Center, FL, USA",
-          "country_code": "USA"
-        }
-      }
-    },
-    {
       "id": "e59ff9a4-f72f-4841-8546-3c94346ecdba",
       "name": "SSLV | AayulSAT-1A & others",
       "net": "2027-01-31T00:00:00Z",
@@ -627,6 +564,69 @@
       },
       "pad": {
         "name": "Unknown Pad",
+        "location": {
+          "name": "Cape Canaveral SFS, FL, USA",
+          "country_code": "USA"
+        }
+      }
+    },
+    {
+      "id": "22023c17-c196-4b56-bfd4-7fc5e9db84c0",
+      "name": "Falcon 9 Block 5 | Transporter 19 (Dedicated SSO Rideshare)",
+      "net": "2027-02-28T00:00:00Z",
+      "mission": {
+        "name": "Transporter 19 (Dedicated SSO Rideshare)"
+      },
+      "rocket": {
+        "configuration": {
+          "full_name": "Falcon 9 Block 5",
+          "name": "Falcon 9"
+        }
+      },
+      "pad": {
+        "name": "Space Launch Complex 4E",
+        "location": {
+          "name": "Vandenberg SFB, CA, USA",
+          "country_code": "USA"
+        }
+      }
+    },
+    {
+      "id": "d3bd7fb2-fac6-49fc-ae52-cee07d2fde67",
+      "name": "Falcon Heavy | Griffin Mission One",
+      "net": "2027-02-28T00:00:00Z",
+      "mission": {
+        "name": "Griffin Mission One"
+      },
+      "rocket": {
+        "configuration": {
+          "full_name": "Falcon Heavy",
+          "name": "Falcon Heavy"
+        }
+      },
+      "pad": {
+        "name": "Launch Complex 39A",
+        "location": {
+          "name": "Kennedy Space Center, FL, USA",
+          "country_code": "USA"
+        }
+      }
+    },
+    {
+      "id": "a5e81552-ecdd-4d89-b6bd-b594e22ca891",
+      "name": "New Glenn | Raven-1",
+      "net": "2027-02-28T00:00:00Z",
+      "mission": {
+        "name": "Raven-1"
+      },
+      "rocket": {
+        "configuration": {
+          "full_name": "New Glenn",
+          "name": "New Glenn"
+        }
+      },
+      "pad": {
+        "name": "Launch Complex 36A",
         "location": {
           "name": "Cape Canaveral SFS, FL, USA",
           "country_code": "USA"
