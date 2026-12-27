@@ -1,29 +1,8 @@
 {
-  "generated_at": "2026-12-27T00:16:06.765Z",
+  "generated_at": "2026-12-27T06:13:00.939Z",
   "source": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=30&hide_recent_previous=true",
   "result_count": 30,
   "results": [
-    {
-      "id": "fa12ae06-9a43-447b-836b-977e5a3fdc97",
-      "name": "Smart Dragon 3 | Geely Constellation Group 07?",
-      "net": "2026-12-27T00:50:00Z",
-      "mission": {
-        "name": "Geely Constellation Group 07?"
-      },
-      "rocket": {
-        "configuration": {
-          "full_name": "Smart Dragon 3",
-          "name": "Smart Dragon 3"
-        }
-      },
-      "pad": {
-        "name": "Haiyang offshore launch location",
-        "location": {
-          "name": "Haiyang Oriental Spaceport",
-          "country_code": "CHN"
-        }
-      }
-    },
     {
       "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
       "name": "Electron | BlackSky Gen-3 7",
@@ -630,6 +609,27 @@
         "location": {
           "name": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
           "country_code": "NZL"
+        }
+      }
+    },
+    {
+      "id": "304b8810-9c89-47ee-a21a-05559fcf14af",
+      "name": "Eris-1 | Flight Two",
+      "net": "2027-03-31T00:00:00Z",
+      "mission": {
+        "name": "Flight Two"
+      },
+      "rocket": {
+        "configuration": {
+          "full_name": "Eris Block 1",
+          "name": "Eris-1"
+        }
+      },
+      "pad": {
+        "name": "Eris Pad",
+        "location": {
+          "name": "Bowen Orbital Spaceport",
+          "country_code": "AUS"
         }
       }
     }
