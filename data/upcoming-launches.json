@@ -1,29 +1,8 @@
 {
-  "generated_at": "2026-12-26T20:35:20.521Z",
+  "generated_at": "2026-12-27T00:16:06.765Z",
   "source": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=30&hide_recent_previous=true",
   "result_count": 30,
   "results": [
-    {
-      "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
-      "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-      "net": "2026-12-26T22:13:09Z",
-      "mission": {
-        "name": "Starlink Group 15-21"
-      },
-      "rocket": {
-        "configuration": {
-          "full_name": "Falcon 9 Block 5",
-          "name": "Falcon 9"
-        }
-      },
-      "pad": {
-        "name": "Space Launch Complex 4E",
-        "location": {
-          "name": "Vandenberg SFB, CA, USA",
-          "country_code": "USA"
-        }
-      }
-    },
     {
       "id": "fa12ae06-9a43-447b-836b-977e5a3fdc97",
       "name": "Smart Dragon 3 | Geely Constellation Group 07?",
@@ -630,6 +609,27 @@
         "location": {
           "name": "Guiana Space Centre, French Guiana",
           "country_code": "GUF"
+        }
+      }
+    },
+    {
+      "id": "eda0f3bb-3a5e-438f-bdba-9dab2a86c281",
+      "name": "Electron | TSIS-2",
+      "net": "2027-03-31T00:00:00Z",
+      "mission": {
+        "name": "TSIS-2"
+      },
+      "rocket": {
+        "configuration": {
+          "full_name": "Electron",
+          "name": "Electron"
+        }
+      },
+      "pad": {
+        "name": "Unknown Pad",
+        "location": {
+          "name": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+          "country_code": "NZL"
         }
       }
     }
