@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T10:40:52.950Z",
+  "generated_at": "2026-12-28T21:16:46.469Z",
   "source": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=30&hide_recent_previous=true",
   "result_count": 30,
   "results": [
@@ -466,27 +466,6 @@
       }
     },
     {
-      "id": "526b4a0f-f0c9-4a20-9066-e9fc8c79307b",
-      "name": "Ariane 62 Block 2 | PLATO",
-      "net": "2027-03-31T00:00:00Z",
-      "mission": {
-        "name": "PLATO"
-      },
-      "rocket": {
-        "configuration": {
-          "full_name": "Ariane 62 Block 2",
-          "name": "Ariane 62"
-        }
-      },
-      "pad": {
-        "name": "Ariane Launch Area 4",
-        "location": {
-          "name": "Guiana Space Centre, French Guiana",
-          "country_code": "GUF"
-        }
-      }
-    },
-    {
       "id": "a5556e79-a01f-48c6-b822-69bbadb4460d",
       "name": "Falcon 9 Block 5 | Crew-14",
       "net": "2027-03-31T00:00:00Z",
@@ -618,6 +597,27 @@
       "net": "2027-03-31T00:00:00Z",
       "mission": {
         "name": "BlueBird 14-16 (Block 2 #9-11)"
+      },
+      "rocket": {
+        "configuration": {
+          "full_name": "Falcon 9 Block 5",
+          "name": "Falcon 9"
+        }
+      },
+      "pad": {
+        "name": "Space Launch Complex 40",
+        "location": {
+          "name": "Cape Canaveral SFS, FL, USA",
+          "country_code": "USA"
+        }
+      }
+    },
+    {
+      "id": "e61d353c-db55-4a57-8184-0fab187231e6",
+      "name": "Falcon 9 Block 5 | Globalstar 2-R Mission 2 (x 9)",
+      "net": "2027-03-31T00:00:00Z",
+      "mission": {
+        "name": "Globalstar 2-R Mission 2 (x 9)"
       },
       "rocket": {
         "configuration": {
