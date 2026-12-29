@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-29T11:53:20.477Z",
+  "generated_at": "2026-12-29T19:28:05.616Z",
   "source": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=30&hide_recent_previous=true",
   "result_count": 30,
   "results": [
     {
       "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
       "name": "Falcon 9 Block 5 | USSF-494",
-      "net": "2026-12-30T01:20:00Z",
+      "net": "2026-12-30T01:28:11Z",
       "mission": {
         "name": "USSF-494"
       },
