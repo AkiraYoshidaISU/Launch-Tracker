@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T07:30:47.106Z",
+  "generated_at": "2026-12-30T15:50:49.102Z",
   "source": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=30&hide_recent_previous=true",
   "result_count": 30,
   "results": [
@@ -9,6 +9,48 @@
       "net": "2027-01-04T00:11:00Z",
       "mission": {
         "name": "USSF-494"
+      },
+      "rocket": {
+        "configuration": {
+          "full_name": "Falcon 9 Block 5",
+          "name": "Falcon 9"
+        }
+      },
+      "pad": {
+        "name": "Space Launch Complex 4E",
+        "location": {
+          "name": "Vandenberg SFB, CA, USA",
+          "country_code": "USA"
+        }
+      }
+    },
+    {
+      "id": "c277ebf9-3ce3-49d6-b212-2f350a2b89ee",
+      "name": "Falcon 9 Block 5 | Amazon Leo (LF-05)",
+      "net": "2027-01-07T23:49:00Z",
+      "mission": {
+        "name": "Amazon Leo (LF-05)"
+      },
+      "rocket": {
+        "configuration": {
+          "full_name": "Falcon 9 Block 5",
+          "name": "Falcon 9"
+        }
+      },
+      "pad": {
+        "name": "Space Launch Complex 40",
+        "location": {
+          "name": "Cape Canaveral SFS, FL, USA",
+          "country_code": "USA"
+        }
+      }
+    },
+    {
+      "id": "5ec63207-4b41-4a8c-ad8b-1d8f1d9031fb",
+      "name": "Falcon 9 Block 5 | USSF-xxx (\"R-10\")",
+      "net": "2027-01-10T02:45:00Z",
+      "mission": {
+        "name": "USSF-xxx (\"R-10\")"
       },
       "rocket": {
         "configuration": {
@@ -168,27 +210,6 @@
         "location": {
           "name": "Guiana Space Centre, French Guiana",
           "country_code": "GUF"
-        }
-      }
-    },
-    {
-      "id": "c277ebf9-3ce3-49d6-b212-2f350a2b89ee",
-      "name": "Falcon 9 Block 5 | Amazon Leo (LF-05)",
-      "net": "2027-01-31T00:00:00Z",
-      "mission": {
-        "name": "Amazon Leo (LF-05)"
-      },
-      "rocket": {
-        "configuration": {
-          "full_name": "Falcon 9 Block 5",
-          "name": "Falcon 9"
-        }
-      },
-      "pad": {
-        "name": "Space Launch Complex 40",
-        "location": {
-          "name": "Cape Canaveral SFS, FL, USA",
-          "country_code": "USA"
         }
       }
     },
@@ -606,27 +627,6 @@
       },
       "pad": {
         "name": "Unknown Pad",
-        "location": {
-          "name": "Cape Canaveral SFS, FL, USA",
-          "country_code": "USA"
-        }
-      }
-    },
-    {
-      "id": "11b218b1-5e40-4b9d-854e-50320299239d",
-      "name": "Falcon 9 Block 5 | BlueBird 14-16 (Block 2 #9-11)",
-      "net": "2027-03-31T00:00:00Z",
-      "mission": {
-        "name": "BlueBird 14-16 (Block 2 #9-11)"
-      },
-      "rocket": {
-        "configuration": {
-          "full_name": "Falcon 9 Block 5",
-          "name": "Falcon 9"
-        }
-      },
-      "pad": {
-        "name": "Space Launch Complex 40",
         "location": {
           "name": "Cape Canaveral SFS, FL, USA",
           "country_code": "USA"
