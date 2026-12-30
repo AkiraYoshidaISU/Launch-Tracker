@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-29T19:28:05.616Z",
+  "generated_at": "2026-12-30T00:54:43.862Z",
   "source": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=30&hide_recent_previous=true",
   "result_count": 30,
   "results": [
     {
-      "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
-      "name": "Falcon 9 Block 5 | USSF-494",
-      "net": "2026-12-30T01:28:11Z",
+      "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
+      "name": "Falcon 9 Block 5 | Starlink Group 15-19",
+      "net": "2027-01-02T17:38:00Z",
       "mission": {
-        "name": "USSF-494"
+        "name": "Starlink Group 15-19"
       },
       "rocket": {
         "configuration": {
@@ -25,11 +25,11 @@
       }
     },
     {
-      "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
-      "name": "Falcon 9 Block 5 | Starlink Group 15-19",
-      "net": "2027-01-02T17:38:00Z",
+      "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
+      "name": "Falcon 9 Block 5 | USSF-494",
+      "net": "2027-01-04T00:11:00Z",
       "mission": {
-        "name": "Starlink Group 15-19"
+        "name": "USSF-494"
       },
       "rocket": {
         "configuration": {
@@ -63,6 +63,27 @@
         "location": {
           "name": "Tanegashima Space Center, Japan",
           "country_code": "JPN"
+        }
+      }
+    },
+    {
+      "id": "cde8d0ac-6b26-4da7-8c96-58666b0ab26d",
+      "name": "Falcon 9 Block 5 | NROL-159",
+      "net": "2027-01-12T18:20:00Z",
+      "mission": {
+        "name": "NROL-159"
+      },
+      "rocket": {
+        "configuration": {
+          "full_name": "Falcon 9 Block 5",
+          "name": "Falcon 9"
+        }
+      },
+      "pad": {
+        "name": "Space Launch Complex 4E",
+        "location": {
+          "name": "Vandenberg SFB, CA, USA",
+          "country_code": "USA"
         }
       }
     },
@@ -597,27 +618,6 @@
       "net": "2027-03-31T00:00:00Z",
       "mission": {
         "name": "BlueBird 14-16 (Block 2 #9-11)"
-      },
-      "rocket": {
-        "configuration": {
-          "full_name": "Falcon 9 Block 5",
-          "name": "Falcon 9"
-        }
-      },
-      "pad": {
-        "name": "Space Launch Complex 40",
-        "location": {
-          "name": "Cape Canaveral SFS, FL, USA",
-          "country_code": "USA"
-        }
-      }
-    },
-    {
-      "id": "e61d353c-db55-4a57-8184-0fab187231e6",
-      "name": "Falcon 9 Block 5 | Globalstar 2-R Mission 2 (x 9)",
-      "net": "2027-03-31T00:00:00Z",
-      "mission": {
-        "name": "Globalstar 2-R Mission 2 (x 9)"
       },
       "rocket": {
         "configuration": {
