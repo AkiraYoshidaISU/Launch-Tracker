@@ -1,29 +1,8 @@
 {
-  "generated_at": "2026-12-30T00:54:43.862Z",
+  "generated_at": "2026-12-30T07:30:47.106Z",
   "source": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=30&hide_recent_previous=true",
   "result_count": 30,
   "results": [
-    {
-      "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
-      "name": "Falcon 9 Block 5 | Starlink Group 15-19",
-      "net": "2027-01-02T17:38:00Z",
-      "mission": {
-        "name": "Starlink Group 15-19"
-      },
-      "rocket": {
-        "configuration": {
-          "full_name": "Falcon 9 Block 5",
-          "name": "Falcon 9"
-        }
-      },
-      "pad": {
-        "name": "Space Launch Complex 4E",
-        "location": {
-          "name": "Vandenberg SFB, CA, USA",
-          "country_code": "USA"
-        }
-      }
-    },
     {
       "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
       "name": "Falcon 9 Block 5 | USSF-494",
@@ -240,6 +219,27 @@
       "net": "2027-01-31T00:00:00Z",
       "mission": {
         "name": "NROL-195"
+      },
+      "rocket": {
+        "configuration": {
+          "full_name": "Falcon 9 Block 5",
+          "name": "Falcon 9"
+        }
+      },
+      "pad": {
+        "name": "Space Launch Complex 4E",
+        "location": {
+          "name": "Vandenberg SFB, CA, USA",
+          "country_code": "USA"
+        }
+      }
+    },
+    {
+      "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
+      "name": "Falcon 9 Block 5 | Starlink Group 15-19",
+      "net": "2027-01-31T00:00:00Z",
+      "mission": {
+        "name": "Starlink Group 15-19"
       },
       "rocket": {
         "configuration": {
