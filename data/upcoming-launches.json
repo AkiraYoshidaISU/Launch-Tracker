@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-31T17:38:29.117Z",
+  "generated_at": "2026-12-31T22:59:39.796Z",
   "source": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=30&hide_recent_previous=true",
   "result_count": 30,
   "results": [
     {
       "id": "c277ebf9-3ce3-49d6-b212-2f350a2b89ee",
       "name": "Falcon 9 Block 5 | Amazon Leo (LF-05)",
-      "net": "2027-01-07T23:49:00Z",
+      "net": "2027-01-07T23:59:00Z",
       "mission": {
         "name": "Amazon Leo (LF-05)"
       },
